@@ -1,0 +1,17 @@
+{
+  "name": "geo-guesser",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env server.js"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "@langchain/core": "^1.1.41",
+    "@langchain/openai": "^1.4.4",
+    "express": "^5.2.1"
+  }
+}
